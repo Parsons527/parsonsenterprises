@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Parsons Enterprises</title>
+
+<style>
+body { margin:0; font-family:Arial; background:#0d0d0d; color:white; }
+
+header { text-align:center; padding:80px 20px; background:#000; }
+
+.gold { color:#d4af37; }
+
+button {
+  padding:15px 25px;
+  margin:10px;
+  border:none;
+  background:#d4af37;
+  color:black;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+.section { padding:60px 20px; text-align:center; }
+
+.services div { margin:10px 0; }
+
+.offer { background:#111; border-top:2px solid #d4af37; border-bottom:2px solid #d4af37; }
+
+.quote-form {
+  max-width:700px;
+  margin:auto;
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+.quote-form input,
+.quote-form select,
+.quote-form textarea {
+  padding:15px;
+  background:#1a1a1a;
+  border:1px solid #333;
+  color:white;
+}
+
+footer { padding:40px; text-align:center; background:black; }
+</style>
+
+</head>
+
+<body>
+
+<header>
+  <h1 class="gold">Parsons Enterprises</h1>
+  <p>Luxury Home Remodeling & Construction</p>
+
+  <button onclick="location.href='tel:3059347012'">Call 305-934-7012</button>
+  <button onclick="location.href='tel:3057333448'">Call 305-733-3448</button>
+  <br>
+  <button onclick="location.href='#quote'">Request a Free Quote</button>
+</header>
+
+<section class="section">
+  <h2 class="gold">Our Services</h2>
+  <div class="services">
+    <div>Kitchen Remodeling</div>
+    <div>Bathroom Remodeling</div>
+    <div>Flooring Installation</div>
+    <div>Full Home Renovations</div>
+    <div>Demolition</div>
+  </div>
+</section>
+
+<section class="section offer">
+  <h2 class="gold">$500 OFF YOUR PROJECT</h2>
+  <p>AND FREE 3D DESIGN INCLUDED</p>
+</section>
+
+<section class="section">
+  <h2 class="gold">Request a Free Quote</h2>
+
+  <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="quote-form">
+    <input type="text" name="name" placeholder="Full Name" required>
+    <input type="tel" name="phone" placeholder="Phone Number" required>
+    <input type="email" name="email" placeholder="Email Address" required>
+
+    <select name="service" required>
+      <option value="">Select Service</option>
+      <option>Kitchen Remodeling</option>
+      <option>Bathroom Remodeling</option>
+      <option>Flooring</option>
+      <option>Full Renovation</option>
+      <option>Demolition</option>
+    </select>
+
+    <textarea name="message" placeholder="Describe your project..." required></textarea>
+
+    <button type="submit">Get My Free Quote</button>
+  </form>
+</section>
+
+<footer>
+  <p>Parsons Enterprises | Alvaro Gomez</p>
+</footer>
+
+</body>
+</html>
